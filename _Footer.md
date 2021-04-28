@@ -1,0 +1,1 @@
+&copy; 2021 IRCbot wiki authors.
